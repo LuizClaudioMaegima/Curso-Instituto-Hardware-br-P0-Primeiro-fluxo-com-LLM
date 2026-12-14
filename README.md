@@ -55,3 +55,12 @@ Como o Ollama local não exige autenticação, os cenários de **credencial ause
 ```powershell
 python -m unittest test_main.py
 ```
+## Requisitos e tecnologias
+
+- **Python:** 3.13
+- **Bibliotecas principais:**
+  - `requests` (comunicação HTTP com a API local do Ollama)
+  - `python-dotenv` (carregamento de variáveis de ambiente via `.env`)
+  - `logging` e `unittest` (registros de execução e testes simulados, nativos do Python)
+
+* os parametros OLLAMA_TEMPERATURE, OLLAMA_NUM_PREDICT e OLLAMA_SYSTEM_PROMPT podem ser ajustados no .env
