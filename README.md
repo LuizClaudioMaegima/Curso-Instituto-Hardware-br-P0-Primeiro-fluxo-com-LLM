@@ -13,14 +13,14 @@ Aplicação Python pelo terminal que recebe uma lista de compras ou gastos pesso
 
 
 ## Justificativa 
-    Foi  utilizado LLM OLLAMA, pois não precisa de api key e pode ser executado localmente.
+  Foi  utilizado LLM OLLAMA, pois não precisa de api key e pode ser executado localmente.
 
 ## Funcionamento da Solução
 
 No terminal o usuario digita  os  itens da compra  e o  LLM retorna os itens organizados por categoria.
 
 ## Limitações do projeto  
-  Este projeto somente e executado localmente.
+ Este projeto somente e executado localmente.
 
 
 ## Link do video
