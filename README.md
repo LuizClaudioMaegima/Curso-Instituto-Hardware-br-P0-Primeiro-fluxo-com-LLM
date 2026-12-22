@@ -9,7 +9,7 @@ Aplicação Python pelo terminal que recebe uma lista de compras ou gastos pesso
 
 
 ## Publico Alvo
-    Pessoas que  fazem  compras ao supermercado e que desejam  ter o controle dos gastos das compras 
+  Pessoas que  fazem  compras ao supermercado e que desejam  ter o controle dos gastos das compras 
 
 
 ## Justificativa 
