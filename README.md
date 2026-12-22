@@ -2,6 +2,31 @@
 
 Aplicação Python pelo terminal que recebe uma lista de compras ou gastos pessoais e utiliza um modelo de linguagem local (via Ollama) para organizar os itens por categoria.
 
+
+
+## Problema Escolhido
+ Para a primeiro fluxo com LLM foi escolhido organizar as compras por categoria 
+
+
+## Publico Alvo
+    Pessoas que  fazem  compras ao supermercado e que desejam  ter o controle dos gastos das compras 
+
+
+## Justificativa 
+    Foi  utilizado LLM OLLAMA, pois não precisa de api key e pode ser executado localmente.
+
+## Funcionamento da Solução
+
+No terminal o usuario digita  os  itens da compra  e o  LLM retorna os itens organizados por categoria.
+
+## Limitações do projeto  
+  Este projeto somente e executado localmente.
+
+
+## Link do video
+
+
+
 ## Instalação
 
 1. Clone o repositório e entre na pasta do projeto.
